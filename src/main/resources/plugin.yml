@@ -1,0 +1,5 @@
+name: Server System
+version: ${project.version}
+main: de.michel13xx.serversystem.ServerSystem.Main
+api-version: 1.17
+authors: [ Einfach_Oscar ]
